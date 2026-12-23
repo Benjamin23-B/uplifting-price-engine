@@ -1,10 +1,14 @@
 __pycache__/
 *.py[cod]
 .venv/
+.libs/
 .pytest_cache/
 .ruff_cache/
 data/raw/*
 !data/raw/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+models/*
+!models/.gitkeep
+reports/audit_log.parquet
 *.parquet

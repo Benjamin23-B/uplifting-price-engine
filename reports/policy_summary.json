@@ -1,0 +1,61 @@
+{
+  "model_used": "SLearner",
+  "evaluation_split": "test",
+  "n_users": 2000,
+  "budget": 10.0,
+  "total_expected_cost": 9.999906170965108,
+  "budget_utilization": 0.9999906170965108,
+  "total_expected_profit": 16.95709567660157,
+  "shadow_price": 0.516582841030987,
+  "margin_floor": 0.01,
+  "sleeping_dog_threshold": 0.0,
+  "holdout_fraction": 0.1,
+  "holdout_count": 203,
+  "arm_counts": {
+    "0": 1629,
+    "1": 288,
+    "2": 83
+  },
+  "negative_cate_assignments": 0,
+  "margin_floor_violations": 0,
+  "smoke_test_passed": true,
+  "smoke_test": {
+    "health": {
+      "status": "ok",
+      "model_loaded": true,
+      "model_name": "SLearner",
+      "model_version": "0.1.0"
+    },
+    "prediction": {
+      "request_id": "pipeline-smoke",
+      "user_id": "smoke_user_001",
+      "cate_estimates": {
+        "0": 0.0,
+        "1": -0.02589633622369424,
+        "2": -0.03884450433554136
+      },
+      "assigned_arm": 0,
+      "shadow_price": 0.516582841030987,
+      "expected_profit": 0.0,
+      "expected_cost": 0.0,
+      "is_holdout": false,
+      "model_version": "0.1.0"
+    },
+    "metrics": {
+      "request_count": 1,
+      "error_count": 0,
+      "p50_latency_ms": 7.987060999994355,
+      "p95_latency_ms": 7.987060999994355,
+      "latency_sla_ms": 50.0,
+      "holdout_rate": 0.0,
+      "arm_counts": {
+        "0": 1
+      },
+      "model_name": "SLearner",
+      "shadow_price": 0.516582841030987,
+      "audit_log_count": 1
+    },
+    "audit_log_path": "/mnt/d/Developer/uplift-pricing-engine/reports/audit_log.parquet"
+  },
+  "model_artifact_path": "/mnt/d/Developer/uplift-pricing-engine/models/model_artifact.joblib"
+}

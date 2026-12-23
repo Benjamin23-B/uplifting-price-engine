@@ -1,0 +1,155 @@
+{
+  "generated_at": "2026-12-23T18:56:56.586501+00:00",
+  "dataset": {
+    "source": "synthetic",
+    "n_total": 10000,
+    "n_train": 6000,
+    "n_val": 2000,
+    "n_test": 2000,
+    "n_features": 15,
+    "features": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9",
+      "x10",
+      "x11",
+      "x12",
+      "x13",
+      "x14"
+    ],
+    "seed": 42
+  },
+  "split": {
+    "strategy": "stratified on treatment x outcome",
+    "test_size": 0.2,
+    "validation_size": 0.2,
+    "identical_validation_split": true,
+    "n_validation": 2000
+  },
+  "metrics": {
+    "primary_uplift_k": 0.2,
+    "uplift_at_k_column": "Uplift@20%",
+    "treatment_cost_for_ipw": 0.1
+  },
+  "models": {
+    "SLearner": {
+      "qini": 0.012351510476923346,
+      "auuc": 0.024800570526510135,
+      "uplift_at_20pct": 0.14090909090909093,
+      "ipw_policy_value": 0.235515026274844,
+      "cate_rmse": 0.07379359969973634,
+      "cate_spearman": 0.8419558845250614,
+      "fit_seconds": 1.6963346210000054,
+      "n_train": 6000,
+      "n_val": 2000,
+      "positive_assignment_rate": 0.489
+    },
+    "TLearner": {
+      "qini": 0.004597147377984209,
+      "auuc": 0.00937101724666169,
+      "uplift_at_20pct": 0.08064394794252616,
+      "ipw_policy_value": 0.21308128058484513,
+      "cate_rmse": 0.15426709060231375,
+      "cate_spearman": 0.5894358617461258,
+      "fit_seconds": 3.3856218949999857,
+      "n_train": 6000,
+      "n_val": 2000,
+      "positive_assignment_rate": 0.445
+    },
+    "XLearner": {
+      "qini": 0.010171378045542679,
+      "auuc": 0.02041794127197749,
+      "uplift_at_20pct": 0.12626262626262624,
+      "ipw_policy_value": 0.22971125323774066,
+      "cate_rmse": 0.06900110214158076,
+      "cate_spearman": 0.81352494853445,
+      "fit_seconds": 4.939122134999934,
+      "n_train": 6000,
+      "n_val": 2000,
+      "positive_assignment_rate": 0.4755
+    },
+    "LinearDML": {
+      "qini": 0.004482292390610899,
+      "auuc": 0.009084251846145901,
+      "uplift_at_20pct": 0.06268986467826565,
+      "ipw_policy_value": 0.20576295526815444,
+      "cate_rmse": 0.14614676058013823,
+      "cate_spearman": 0.5082728533578673,
+      "fit_seconds": 3.6618301209998663,
+      "n_train": 6000,
+      "n_val": 2000,
+      "positive_assignment_rate": 0.4775
+    },
+    "CausalForestDML": {
+      "qini": 0.010165665683248584,
+      "auuc": 0.01940388402058151,
+      "uplift_at_20pct": 0.1529335912314636,
+      "ipw_policy_value": 0.22964476081159638,
+      "cate_rmse": 0.07771713122469742,
+      "cate_spearman": 0.7732550992109684,
+      "fit_seconds": 12.167382910000015,
+      "n_train": 6000,
+      "n_val": 2000,
+      "positive_assignment_rate": 0.4165
+    }
+  },
+  "comparison_table": [
+    {
+      "model": "SLearner",
+      "Qini": 0.012352,
+      "AUUC": 0.024801,
+      "Uplift@20%": 0.140909,
+      "IPW Policy Value": 0.235515,
+      "CATE RMSE": 0.073794,
+      "CATE Spearman": 0.841956,
+      "Fit Seconds": 1.696
+    },
+    {
+      "model": "TLearner",
+      "Qini": 0.004597,
+      "AUUC": 0.009371,
+      "Uplift@20%": 0.080644,
+      "IPW Policy Value": 0.213081,
+      "CATE RMSE": 0.154267,
+      "CATE Spearman": 0.589436,
+      "Fit Seconds": 3.386
+    },
+    {
+      "model": "XLearner",
+      "Qini": 0.010171,
+      "AUUC": 0.020418,
+      "Uplift@20%": 0.126263,
+      "IPW Policy Value": 0.229711,
+      "CATE RMSE": 0.069001,
+      "CATE Spearman": 0.813525,
+      "Fit Seconds": 4.939
+    },
+    {
+      "model": "LinearDML",
+      "Qini": 0.004482,
+      "AUUC": 0.009084,
+      "Uplift@20%": 0.06269,
+      "IPW Policy Value": 0.205763,
+      "CATE RMSE": 0.146147,
+      "CATE Spearman": 0.508273,
+      "Fit Seconds": 3.662
+    },
+    {
+      "model": "CausalForestDML",
+      "Qini": 0.010166,
+      "AUUC": 0.019404,
+      "Uplift@20%": 0.152934,
+      "IPW Policy Value": 0.229645,
+      "CATE RMSE": 0.077717,
+      "CATE Spearman": 0.773255,
+      "Fit Seconds": 12.167
+    }
+  ]
+}
